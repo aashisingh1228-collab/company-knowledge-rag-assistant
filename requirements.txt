@@ -1,0 +1,12 @@
+
+streamlit
+pymupdf
+python-docx
+langchain-text-splitters
+sentence-transformers
+chromadb
+google-genai
+python-dotenv
+pandas
+numpy
+scikit-learn

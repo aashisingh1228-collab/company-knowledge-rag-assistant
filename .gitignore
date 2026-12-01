@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# API keys and environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB generated database
+vector_store/
+
+# System files
+.DS_Store
+Thumbs.db
+.env.txt
